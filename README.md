@@ -86,8 +86,8 @@ See full grid details in [Kourmpetis et al. (2026)](https://doi.org/10.48550/arX
 ## Reference
 
 Kourmpetis et al. (2026)  
-*Modeling X-Ray reflection spectra from returning radiation: application to 4U 1630–47*  
-[arXiv:2601.14860](https://doi.org/10.48550/arXiv.2601.14860)
+*Modeling X-Ray reflection spectra from disk returning radiation: application to 4U 1630–47*  
+[A&A, 714, A428 (2026)](https://doi.org/10.1051/0004-6361/202659128)
 
 ---
 
